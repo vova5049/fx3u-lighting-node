@@ -1,0 +1,79 @@
+# Instrukcja fx3u-lighting-node: dane dokumentu. PDF: python3 tools/build_instrukcja.py
+# Format: prywatny generator PDF autora (gotowy PDF jest w repo)
+
+[dokument]
+tytul = "Oświetlenie FX3U"
+podtytul = "ESP32-C6, MQTT, Home Assistant: opis systemu i serwis"
+wydanie = "2026-12-04"
+autor = "Volodymyr Kyrieiev"
+wyjscie = "instrukcja-fx3u-oswietlenie.pdf"
+metryka = [
+  ["System", "Sterowanie oświetleniem domu: Mitsubishi FX3U-48M, węzły XIAO ESP32-C6, MQTT, Home Assistant"],
+  ["Stacje", "PLC1, PLC2 (PLC3 w planie)"],
+  ["Dla", "właściciel, serwis, autor zmian"],
+]
+
+[firma]
+nazwa = "Projekt domowy fx3u-lighting-node"
+kolor_glowny = "#1f2a44"
+kolor_akcent = "#1d7f4e"
+
+[[rozdzial]]
+plik = "01-architektura.md"
+tytul = "Architektura systemu"
+zakladka = "Archit."
+h2_nowa_strona = false
+
+[[rozdzial]]
+plik = "02-wezel-esp32c6.md"
+tytul = "Węzeł ESP32-C6 w PLC"
+zakladka = "Węzeł"
+h2_nowa_strona = false
+kolor = "#c56a00"
+
+[[rozdzial]]
+plik = "03-logika-plc.md"
+tytul = "Logika programu PLC"
+zakladka = "Logika"
+h2_nowa_strona = false
+kolor = "#1d7f4e"
+
+[[rozdzial]]
+plik = "04-tabela-i-siec-plc.md"
+tytul = "Tabela powiązań i synchronizacja między PLC"
+zakladka = "Tabela"
+h2_nowa_strona = false
+kolor = "#7b3fa6"
+
+[[rozdzial]]
+plik = "05-mqtt-i-home-assistant.md"
+tytul = "MQTT i Home Assistant"
+zakladka = "MQTT/HA"
+h2_nowa_strona = false
+kolor = "#1f63c6"
+
+[[rozdzial]]
+plik = "06-wgrywanie-i-aktualizacje.md"
+tytul = "Wgrywanie programu PLC i aktualizacja firmware"
+zakladka = "Wgrywanie"
+h2_nowa_strona = false
+kolor = "#0f7c8a"
+
+[[rozdzial]]
+plik = "07-bezpieczenstwo.md"
+tytul = "Bezpieczeństwo, certyfikaty i klucze"
+zakladka = "Bezpiecz."
+h2_nowa_strona = false
+kolor = "#b3261e"
+
+[[rozdzial]]
+plik = "08-slownik.md"
+tytul = "Słownik pojęć"
+zakladka = "Słownik"
+h2_nowa_strona = false
+kolor = "#6b6f80"
+
+[slownik]
+zrodlo = "../slownik.md"
+plik = "08-slownik.md"
+przed = "[English](../manual/08-glossary.md) · **Polski** <!-- tylko-md -->"

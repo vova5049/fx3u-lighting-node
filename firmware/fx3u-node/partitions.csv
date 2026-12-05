@@ -1,0 +1,9 @@
+# Name,   Type, SubType, Offset,   Size,     Flags
+# D21: two OTA slots; nvs/fxcfg/fximg keep their offsets (provision.sh writes fxcfg at 0x10000).
+nvs,      data, nvs,     0x9000,   0x6000,
+phy_init, data, phy,     0xf000,   0x1000,
+fxcfg,    data, nvs,     0x10000,  0x6000,
+fximg,    data, 0x40,    0x16000,  0x10000,
+otadata,  data, ota,     0x26000,  0x2000,
+ota_0,    app,  ota_0,   0x30000,  0x1D0000,
+ota_1,    app,  ota_1,   0x200000, 0x1D0000,

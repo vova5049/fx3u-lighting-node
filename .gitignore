@@ -1,0 +1,10 @@
+__pycache__/
+.cache/
+*.pyc
+.pytest_cache/
+*Zone.Identifier
+/hardware_backups/
+firmware/fx3u-node/keys/
+firmware/fx3u-node/provision/secrets*.env
+!firmware/fx3u-node/provision/secrets.env.example
+firmware/fx3u-node/scripts/boards.txt

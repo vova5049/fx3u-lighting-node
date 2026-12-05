@@ -1,0 +1,10 @@
+{
+  "domain": "fx3u_links",
+  "name": "FX3U Powiązania (ESP-NOW)",
+  "version": "0.1.0",
+  "documentation": "https://github.com/vova5049/fx3u-lighting-node/blob/main/docs/instrukcja/05-mqtt-i-home-assistant.md",
+  "dependencies": ["mqtt", "http", "frontend", "panel_custom", "websocket_api"],
+  "codeowners": [],
+  "iot_class": "local_push",
+  "requirements": []
+}

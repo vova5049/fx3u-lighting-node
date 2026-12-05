@@ -1,0 +1,81 @@
+# English manual fx3u-lighting-node: document data. PDF: python3 tools/build_instrukcja.py --lang en
+# Translation of docs/instrukcja/instrukcja.toml (Polish source).
+
+[dokument]
+tytul = "FX3U Lighting"
+podtytul = "ESP32-C6, MQTT, Home Assistant: system description and service"
+wydanie = "2026-12-04"
+autor = "Volodymyr Kyrieiev"
+wyjscie = "manual-fx3u-lighting.pdf"
+jezyk = "en"
+metryka = [
+  ["System", "House lighting control: Mitsubishi FX3U-48M, XIAO ESP32-C6 nodes, MQTT, Home Assistant"],
+  ["Stations", "PLC1, PLC2 (PLC3 planned)"],
+  ["For", "owner, service, author of changes"],
+  ["Language", "English translation; the Polish manual is the source"],
+]
+
+[firma]
+nazwa = "Home project fx3u-lighting-node"
+kolor_glowny = "#1f2a44"
+kolor_akcent = "#1d7f4e"
+
+[[rozdzial]]
+plik = "01-architecture.md"
+tytul = "System architecture"
+zakladka = "Archit."
+h2_nowa_strona = false
+
+[[rozdzial]]
+plik = "02-node-esp32c6.md"
+tytul = "ESP32-C6 node in the PLC"
+zakladka = "Node"
+h2_nowa_strona = false
+kolor = "#c56a00"
+
+[[rozdzial]]
+plik = "03-plc-logic.md"
+tytul = "PLC program logic"
+zakladka = "Logic"
+h2_nowa_strona = false
+kolor = "#1d7f4e"
+
+[[rozdzial]]
+plik = "04-table-and-plc-network.md"
+tytul = "Link table and synchronization between PLCs"
+zakladka = "Table"
+h2_nowa_strona = false
+kolor = "#7b3fa6"
+
+[[rozdzial]]
+plik = "05-mqtt-and-home-assistant.md"
+tytul = "MQTT and Home Assistant"
+zakladka = "MQTT/HA"
+h2_nowa_strona = false
+kolor = "#1f63c6"
+
+[[rozdzial]]
+plik = "06-writing-and-updates.md"
+tytul = "PLC program write and firmware update"
+zakladka = "Write"
+h2_nowa_strona = false
+kolor = "#0f7c8a"
+
+[[rozdzial]]
+plik = "07-security.md"
+tytul = "Security, certificates and keys"
+zakladka = "Security"
+h2_nowa_strona = false
+kolor = "#b3261e"
+
+[[rozdzial]]
+plik = "08-glossary.md"
+tytul = "Glossary"
+zakladka = "Glossary"
+h2_nowa_strona = false
+kolor = "#6b6f80"
+
+[slownik]
+zrodlo = "../glossary.md"
+plik = "08-glossary.md"
+przed = "**English** · [Polski](../instrukcja/08-slownik.md) <!-- tylko-md -->"

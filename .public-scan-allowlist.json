@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "path": "LICENSE",
+      "line_sha256": "eb77761e3ff0410c85f187774d28f5ddf97008008ab1e74ebaddf67275449ced",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "docs/instrukcja/instrukcja.toml",
+      "line_sha256": "e02a0a19b2012d8c86f0692700dd6fbee24b3c4bd1dd34ca7e8bf3a5cf073f1f",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "docs/manual/manual.toml",
+      "line_sha256": "e02a0a19b2012d8c86f0692700dd6fbee24b3c4bd1dd34ca7e8bf3a5cf073f1f",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "tools/draw_schemat_xiao.py",
+      "line_sha256": "2071b17df7364c6d5e2725b8dea94f63009cab7f37f3ea57527cf96d83cd4893",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "tools/draw_schemat_xiao.py",
+      "line_sha256": "7a1f02e0bccf64c0b0124805a6a5261fedc6fe6ec00966aac945500a0e9f52aa",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "tools/draw_schemat_xiao.py",
+      "line_sha256": "9b8ce4d1de153fff95e1645cd90f32d48e77fcd11db17ec931a4756fb43808d4",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "tools/draw_schemat_xiao.py",
+      "line_sha256": "5df2665f3b8c159edcc75ac871c5d2c5be5143659170da6ee920fc5b8963da61",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "docs/schematy/eplan/01-title.svg",
+      "line_sha256": "aab53b5adc1e191e64d8d8ac42be5ed115b89688adf0d39f03fbc4f4aea8244d",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "docs/schematy/eplan/01-title.svg",
+      "line_sha256": "2c65dff9a15e4f1a1bc7a607e1e5069b9276c2e6078b7878bd61849594e1dbbc",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "docs/schematy/eplan/02-toc.svg",
+      "line_sha256": "aab53b5adc1e191e64d8d8ac42be5ed115b89688adf0d39f03fbc4f4aea8244d",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "docs/schematy/eplan/02-toc.svg",
+      "line_sha256": "0b759ae64b9c779b96a726f9fce417dda03a5678efb9a5db2dbbdc2b7f41a126",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "docs/schematy/eplan/02-toc.svg",
+      "line_sha256": "a68223555574b631422c95b8b1f543599c0a7f4d467f4e0e76f5f427d5716f95",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "docs/schematy/eplan/02-toc.svg",
+      "line_sha256": "645aa181202e7f730a5872dcf87cb8da010c72e9bc84faa7f6caef65fecb6bc1",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "docs/schematy/eplan/02-toc.svg",
+      "line_sha256": "6ae3e6d82d5f6873c226b7fbb6ca658ea4e25b7c0ef290a2c4c45d64b2a9e808",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "docs/schematy/eplan/03-polaczenie.svg",
+      "line_sha256": "aab53b5adc1e191e64d8d8ac42be5ed115b89688adf0d39f03fbc4f4aea8244d",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "docs/schematy/eplan/04-dev.svg",
+      "line_sha256": "aab53b5adc1e191e64d8d8ac42be5ed115b89688adf0d39f03fbc4f4aea8244d",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "docs/schematy/eplan-en/01-title.svg",
+      "line_sha256": "aab53b5adc1e191e64d8d8ac42be5ed115b89688adf0d39f03fbc4f4aea8244d",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "docs/schematy/eplan-en/01-title.svg",
+      "line_sha256": "2c65dff9a15e4f1a1bc7a607e1e5069b9276c2e6078b7878bd61849594e1dbbc",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "docs/schematy/eplan-en/02-toc.svg",
+      "line_sha256": "aab53b5adc1e191e64d8d8ac42be5ed115b89688adf0d39f03fbc4f4aea8244d",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "docs/schematy/eplan-en/02-toc.svg",
+      "line_sha256": "0b759ae64b9c779b96a726f9fce417dda03a5678efb9a5db2dbbdc2b7f41a126",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "docs/schematy/eplan-en/02-toc.svg",
+      "line_sha256": "a68223555574b631422c95b8b1f543599c0a7f4d467f4e0e76f5f427d5716f95",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "docs/schematy/eplan-en/02-toc.svg",
+      "line_sha256": "645aa181202e7f730a5872dcf87cb8da010c72e9bc84faa7f6caef65fecb6bc1",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "docs/schematy/eplan-en/02-toc.svg",
+      "line_sha256": "6ae3e6d82d5f6873c226b7fbb6ca658ea4e25b7c0ef290a2c4c45d64b2a9e808",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "docs/schematy/eplan-en/03-polaczenie.svg",
+      "line_sha256": "aab53b5adc1e191e64d8d8ac42be5ed115b89688adf0d39f03fbc4f4aea8244d",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "docs/schematy/eplan-en/04-dev.svg",
+      "line_sha256": "aab53b5adc1e191e64d8d8ac42be5ed115b89688adf0d39f03fbc4f4aea8244d",
+      "reason": "Approved public author identity."
+    },
+    {
+      "path": "git:author_name",
+      "line_sha256": "a9ecc5720e769c68cd5d2f1bf84f5fffbdf68eaad3939cb97f9eda7467ab0c1e",
+      "reason": "Approved public GitHub handle."
+    },
+    {
+      "path": "git:committer_name",
+      "line_sha256": "a9ecc5720e769c68cd5d2f1bf84f5fffbdf68eaad3939cb97f9eda7467ab0c1e",
+      "reason": "Approved public GitHub handle."
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" data-page="3" data-key="polaczenie" data-set="E" data-total="4" data-name="Connection as built: 5 wires" font-family="Tahoma, DejaVu Sans, Verdana, Arial, sans-serif" stroke="#000" fill="#000" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="420" height="297" fill="#fff" stroke="none"/>
+<g fill="none">
+<rect x="0.5" y="0.5" width="415" height="296" stroke-width="0.3" fill="none"/>
+<line x1="0.5" y1="6" x2="415.5" y2="6" stroke-width="0.25"/>
+<text x="21.25" y="4.4" font-size="2.6" stroke="none" fill="#000" text-anchor="middle">0</text>
+<line x1="42" y1="0.5" x2="42" y2="6" stroke-width="0.25"/>
+<text x="62.75" y="4.4" font-size="2.6" stroke="none" fill="#000" text-anchor="middle">1</text>
+<line x1="83.5" y1="0.5" x2="83.5" y2="6" stroke-width="0.25"/>
+<text x="104.25" y="4.4" font-size="2.6" stroke="none" fill="#000" text-anchor="middle">2</text>
+<line x1="125" y1="0.5" x2="125" y2="6" stroke-width="0.25"/>
+<text x="145.75" y="4.4" font-size="2.6" stroke="none" fill="#000" text-anchor="middle">3</text>
+<line x1="166.5" y1="0.5" x2="166.5" y2="6" stroke-width="0.25"/>
+<text x="187.25" y="4.4" font-size="2.6" stroke="none" fill="#000" text-anchor="middle">4</text>
+<line x1="208" y1="0.5" x2="208" y2="6" stroke-width="0.25"/>
+<text x="228.75" y="4.4" font-size="2.6" stroke="none" fill="#000" text-anchor="middle">5</text>
+<line x1="249.5" y1="0.5" x2="249.5" y2="6" stroke-width="0.25"/>
+<text x="270.25" y="4.4" font-size="2.6" stroke="none" fill="#000" text-anchor="middle">6</text>
+<line x1="291" y1="0.5" x2="291" y2="6" stroke-width="0.25"/>
+<text x="311.75" y="4.4" font-size="2.6" stroke="none" fill="#000" text-anchor="middle">7</text>
+<line x1="332.5" y1="0.5" x2="332.5" y2="6" stroke-width="0.25"/>
+<text x="353.25" y="4.4" font-size="2.6" stroke="none" fill="#000" text-anchor="middle">8</text>
+<line x1="374" y1="0.5" x2="374" y2="6" stroke-width="0.25"/>
+<text x="394.75" y="4.4" font-size="2.6" stroke="none" fill="#000" text-anchor="middle">9</text>
+<line x1="0.5" y1="279.5" x2="415.5" y2="279.5" stroke-width="0.3"/>
+<text x="1.5" y="278.1" font-size="2.4" stroke="none" fill="#000">=DOC+DOC/2</text>
+<text x="414.5" y="278.1" font-size="2.4" stroke="none" fill="#000" text-anchor="end">=DOC+DOC/4</text>
+<line x1="59.08" y1="279.5" x2="59.08" y2="296.5" stroke-width="0.3"/>
+<line x1="98.13" y1="279.5" x2="98.13" y2="296.5" stroke-width="0.3"/>
+<line x1="181.55" y1="279.5" x2="181.55" y2="296.5" stroke-width="0.3"/>
+<line x1="227.7" y1="279.5" x2="227.7" y2="296.5" stroke-width="0.3"/>
+<line x1="296.93" y1="279.5" x2="296.93" y2="296.5" stroke-width="0.3"/>
+<line x1="20.38" y1="279.5" x2="20.38" y2="296.5" stroke-width="0.2"/>
+<line x1="40.26" y1="279.5" x2="40.26" y2="296.5" stroke-width="0.2"/>
+<line x1="0.5" y1="283.75" x2="98.13" y2="283.75" stroke-width="0.2"/>
+<line x1="0.5" y1="288" x2="98.13" y2="288" stroke-width="0.2"/>
+<line x1="0.5" y1="292.25" x2="98.13" y2="292.25" stroke-width="0.2"/>
+<text x="0.86" y="295.5" font-size="1.9" stroke="none" fill="#000">Rev.</text>
+<text x="21.09" y="295.5" font-size="1.9" stroke="none" fill="#000">Date</text>
+<text x="40.97" y="295.5" font-size="1.9" stroke="none" fill="#000">Name</text>
+<line x1="78.6" y1="279.5" x2="78.6" y2="296.5" stroke-width="0.2"/>
+<text x="60.14" y="282.75" font-size="1.9" stroke="none" fill="#000">Date</text>
+<text x="79.31" y="282.75" font-size="1.55" stroke="none" fill="#000">2026-12-05</text>
+<text x="60.14" y="287" font-size="1.9" stroke="none" fill="#000">Drawn</text>
+<text x="79.31" y="287" font-size="1.55" stroke="none" fill="#000">Volodymyr Kyrieiev</text>
+<text x="60.14" y="291.25" font-size="1.9" stroke="none" fill="#000">Checked</text>
+<text x="60.14" y="295.5" font-size="1.9" stroke="none" fill="#000">Orig.</text>
+<text x="99.19" y="282.75" font-size="2.9" stroke="none" fill="#000">FX3U – XIAO ESP32-C6 node (fx3u-node)</text>
+<text x="99.19" y="287" font-size="1.9" stroke="none" fill="#000">Connection to the programming port</text>
+<text x="99.19" y="291.25" font-size="2.6" stroke="none" fill="#000" font-weight="bold">AS BUILT</text>
+<line x1="98.13" y1="292.25" x2="181.55" y2="292.25" stroke-width="0.2"/>
+<text x="99.19" y="295.5" font-size="1.8" stroke="none" fill="#000">Replaces </text>
+<text x="140.73" y="295.5" font-size="1.8" stroke="none" fill="#000">Replaced by </text>
+<line x1="139.66" y1="292.25" x2="139.66" y2="296.5" stroke-width="0.2"/>
+<text x="182.62" y="282.75" font-size="1.8" stroke="none" fill="#000">Client:</text>
+<text x="182.62" y="287" font-size="2.6" stroke="none" fill="#000">single-family house</text>
+<text x="182.62" y="291.25" font-size="1.9" stroke="none" fill="#000">FX3U lighting controller</text>
+<text x="228.77" y="282.75" font-size="2.9" stroke="none" fill="#000">Connection as built: 5 wires</text>
+<line x1="366.15" y1="283.75" x2="415.5" y2="283.75" stroke-width="0.2"/>
+<line x1="366.15" y1="288" x2="415.5" y2="288" stroke-width="0.2"/>
+<line x1="366.15" y1="292.25" x2="415.5" y2="292.25" stroke-width="0.2"/>
+<line x1="366.15" y1="279.5" x2="366.15" y2="292.25" stroke-width="0.2"/>
+<text x="367.57" y="282.75" font-size="2.2" stroke="none" fill="#000">= NODE</text>
+<text x="367.57" y="287" font-size="2.2" stroke="none" fill="#000">+ P</text>
+<text x="341.3" y="291.25" font-size="1.9" stroke="none" fill="#000" text-anchor="middle">in the PLC</text>
+<line x1="385.68" y1="292.25" x2="385.68" y2="296.5" stroke-width="0.2"/>
+<text x="387.1" y="291.25" font-size="1.8" stroke="none" fill="#000">Sheet</text>
+<text x="414.43" y="291.25" font-size="2.3" stroke="none" fill="#000" text-anchor="end" class="pageno">3</text>
+<text x="387.1" y="295.5" font-size="1.8" stroke="none" fill="#000">Sheet</text>
+<text x="414.43" y="295.5" font-size="2.3" stroke="none" fill="#000" text-anchor="end">4</text>
+<g class="sym" data-dt="-A1" data-col="0">
+<polygon points="30,50 76,50 76,130 30,130" stroke-width="0.5" fill="none"/>
+<line x1="76" y1="76.67" x2="80" y2="76.67" stroke-width="0.35"/>
+<text x="75" y="77.37" font-size="1.9" stroke="none" fill="#000" text-anchor="end">TXD</text>
+<line x1="76" y1="103.33" x2="80" y2="103.33" stroke-width="0.35"/>
+<text x="75" y="104.03" font-size="1.9" stroke="none" fill="#000" text-anchor="end">RXD</text>
+<text x="53" y="89.5" font-size="2.8" stroke="none" fill="#000" text-anchor="middle" font-weight="bold">FX3U CPU</text>
+<text x="53" y="93.2" font-size="2" stroke="none" fill="#000" text-anchor="middle">programming port</text>
+</g>
+<text x="28" y="54" font-size="2.5" stroke="none" fill="#000" text-anchor="end" class="dt" data-dt="-A1">-A1</text>
+<text x="28" y="56.62" font-size="1.7" stroke="none" fill="#000" text-anchor="end">=PLC+P</text>
+<g class="sym" data-dt="-U1" data-col="4">
+<polygon points="170,50 226,50 226,130 170,130" stroke-width="0.5" fill="none"/>
+<line x1="198" y1="46" x2="198" y2="50" stroke-width="0.35"/>
+<text x="198" y="53" font-size="1.9" stroke="none" fill="#000" text-anchor="middle">1 VCC</text>
+<line x1="198" y1="130" x2="198" y2="134" stroke-width="0.35"/>
+<text x="198" y="128.8" font-size="1.9" stroke="none" fill="#000" text-anchor="middle">4 GND</text>
+<line x1="166" y1="76.67" x2="170" y2="76.67" stroke-width="0.35"/>
+<text x="171" y="77.37" font-size="1.9" stroke="none" fill="#000">3 D</text>
+<line x1="166" y1="103.33" x2="170" y2="103.33" stroke-width="0.35"/>
+<text x="171" y="104.03" font-size="1.9" stroke="none" fill="#000">2 R</text>
+<line x1="226" y1="66" x2="230" y2="66" stroke-width="0.35"/>
+<text x="225" y="66.7" font-size="1.9" stroke="none" fill="#000" text-anchor="end">Y 5</text>
+<line x1="226" y1="82" x2="230" y2="82" stroke-width="0.35"/>
+<text x="225" y="82.7" font-size="1.9" stroke="none" fill="#000" text-anchor="end">Z 6</text>
+<line x1="226" y1="98" x2="230" y2="98" stroke-width="0.35"/>
+<text x="225" y="98.7" font-size="1.9" stroke="none" fill="#000" text-anchor="end">B 7</text>
+<line x1="226" y1="114" x2="230" y2="114" stroke-width="0.35"/>
+<text x="225" y="114.7" font-size="1.9" stroke="none" fill="#000" text-anchor="end">A 8</text>
+<text x="198" y="89.5" font-size="2.8" stroke="none" fill="#000" text-anchor="middle" font-weight="bold">IC1 MAX3488*</text>
+<text x="198" y="93.2" font-size="2" stroke="none" fill="#000" text-anchor="middle">pinout SN65HVD32, SOIC-8</text>
+</g>
+<text x="168" y="46" font-size="2.5" stroke="none" fill="#000" text-anchor="end" class="dt" data-dt="-U1">-U1</text>
+<text x="168" y="48.62" font-size="1.7" stroke="none" fill="#000" text-anchor="end">=PLC+P</text>
+<g class="sym" data-dt="-X1" data-col="6">
+<polygon points="290,50 324,50 324,130 290,130" stroke-width="0.5" fill="none"/>
+<line x1="286" y1="66" x2="290" y2="66" stroke-width="0.35"/>
+<text x="291" y="66.7" font-size="1.9" stroke="none" fill="#000">Y*</text>
+<line x1="286" y1="82" x2="290" y2="82" stroke-width="0.35"/>
+<text x="291" y="82.7" font-size="1.9" stroke="none" fill="#000">Z*</text>
+<line x1="286" y1="98" x2="290" y2="98" stroke-width="0.35"/>
+<text x="291" y="98.7" font-size="1.9" stroke="none" fill="#000">B*</text>
+<line x1="286" y1="114" x2="290" y2="114" stroke-width="0.35"/>
+<text x="291" y="114.7" font-size="1.9" stroke="none" fill="#000">A*</text>
+<text x="307" y="89.5" font-size="2.8" stroke="none" fill="#000" text-anchor="middle" font-weight="bold">MINI-DIN 8</text>
+<text x="307" y="93.2" font-size="2" stroke="none" fill="#000" text-anchor="middle">pins*</text>
+</g>
+<text x="326" y="46" font-size="2.5" stroke="none" fill="#000" class="dt" data-dt="-X1">-X1</text>
+<text x="326" y="48.62" font-size="1.7" stroke="none" fill="#000">=PLC+P</text>
+<polyline points="230,66 286,66" stroke-width="0.35" fill="none"/>
+<polyline points="230,82 286,82" stroke-width="0.35" fill="none"/>
+<polyline points="230,98 286,98" stroke-width="0.35" fill="none"/>
+<polyline points="230,114 286,114" stroke-width="0.35" fill="none"/>
+<text x="330" y="98" font-size="2.2" stroke="none" fill="#000">→ SC-09 cable → PC (GX)</text>
+<polyline points="80,76.67 166,76.67" stroke-width="0.35" fill="none"/>
+<text x="85" y="75.17" font-size="2" stroke="none" fill="#000">net D (PLC TX)</text>
+<line x1="198" y1="46" x2="198" y2="38" stroke-width="0.35"/>
+<text x="199.5" y="36.5" font-size="2" stroke="none" fill="#000">+3.3 V PLC</text>
+<polyline points="166,103.33 132,103.33" stroke-width="0.35" fill="none"/>
+<polyline points="80,103.33 124,103.33" stroke-width="0.35" fill="none"/>
+<line x1="125.8" y1="105.83" x2="127.4" y2="100.83" stroke-width="0.35"/>
+<line x1="128.6" y1="105.83" x2="130.2" y2="100.83" stroke-width="0.35"/>
+<text x="128" y="97.83" font-size="2" stroke="none" fill="#000" text-anchor="middle">track cut</text>
+<text x="140" y="101.83" font-size="1.9" stroke="none" fill="#000">net R (from MINI-DIN)</text>
+<text x="85" y="101.83" font-size="1.9" stroke="none" fill="#000">RX</text>
+<circle cx="100" cy="76.67" r="0.7" fill="#000" stroke="none"/>
+<circle cx="124" cy="103.33" r="0.7" fill="#000" stroke="none"/>
+<circle cx="132" cy="103.33" r="0.7" fill="#000" stroke="none"/>
+<g class="sym" data-dt="-A2" data-col="2">
+<polygon points="85,200 235,200 235,232 85,232" stroke-width="0.5" fill="none"/>
+<line x1="100" y1="196" x2="100" y2="200" stroke-width="0.35"/>
+<text x="100" y="203" font-size="1.9" stroke="none" fill="#000" text-anchor="middle">D1</text>
+<line x1="124" y1="196" x2="124" y2="200" stroke-width="0.35"/>
+<text x="124" y="203" font-size="1.9" stroke="none" fill="#000" text-anchor="middle">D3</text>
+<line x1="132" y1="196" x2="132" y2="200" stroke-width="0.35"/>
+<text x="132" y="203" font-size="1.9" stroke="none" fill="#000" text-anchor="middle">D2</text>
+<line x1="198" y1="196" x2="198" y2="200" stroke-width="0.35"/>
+<text x="198" y="203" font-size="1.9" stroke="none" fill="#000" text-anchor="middle">GND</text>
+<line x1="220" y1="196" x2="220" y2="200" stroke-width="0.35"/>
+<text x="220" y="203" font-size="1.9" stroke="none" fill="#000" text-anchor="middle">3V3</text>
+<line x1="235" y1="216" x2="239" y2="216" stroke-width="0.35"/>
+<text x="234" y="216.7" font-size="1.9" stroke="none" fill="#000" text-anchor="end">USB-C</text>
+<text x="160" y="215.5" font-size="2.8" stroke="none" fill="#000" text-anchor="middle" font-weight="bold">XIAO ESP32-C6</text>
+<text x="160" y="219.2" font-size="2" stroke="none" fill="#000" text-anchor="middle">fx3u-node firmware</text>
+</g>
+<text x="83" y="204" font-size="2.5" stroke="none" fill="#000" text-anchor="end" class="dt" data-dt="-A2">-A2</text>
+<text x="83" y="206.62" font-size="1.7" stroke="none" fill="#000" text-anchor="end">=NODE+P</text>
+<polyline points="100,76.67 100,196" stroke-width="0.35" fill="none"/>
+<polyline points="124,103.33 124,196" stroke-width="0.35" fill="none"/>
+<polyline points="132,103.33 132,196" stroke-width="0.35" fill="none"/>
+<polyline points="198,134 198,196" stroke-width="0.35" fill="none"/>
+<text x="98.5" y="185" font-size="1.9" stroke="none" fill="#000" text-anchor="end">D1 GPIO1 (receive)</text>
+<text x="122.5" y="160" font-size="1.9" stroke="none" fill="#000" text-anchor="end">D3 TX</text>
+<text x="133.5" y="160" font-size="1.9" stroke="none" fill="#000">D2 RX</text>
+<text x="199.5" y="160" font-size="1.9" stroke="none" fill="#000">GND</text>
+<line x1="220" y1="196" x2="220" y2="171" stroke-width="0.35"/>
+<text x="221.5" y="170" font-size="1.9" stroke="none" fill="#000">+3.3 V PLC (FX3U-IF board, bottom side)*</text>
+<line x1="239" y1="216" x2="251" y2="216" stroke-width="0.35"/>
+<text x="253" y="216.8" font-size="1.9" stroke="none" fill="#000">service: connects USB 3V3 to PLC 3.3 V (risk not measured*)</text>
+<text x="70" y="195" font-size="1.9" stroke="none" fill="#000">-W1 5 wires</text>
+<text x="262" y="150" font-size="2.1" stroke="none" fill="#000">AS BUILT: 5 wires, no resistors and no gates.</text>
+<text x="262" y="153.4" font-size="2.1" stroke="none" fill="#000">Track R → CPU RX is cut.</text>
+<text x="262" y="156.8" font-size="2.1" stroke="none" fill="#000">D2 listens to R before the cut (requests from MINI-DIN).</text>
+<text x="262" y="160.2" font-size="2.1" stroke="none" fill="#000">D3 drives the CPU RX after the cut: relay D2 → D3</text>
+<text x="262" y="163.6" font-size="2.1" stroke="none" fill="#000">and the own requests of the node.</text>
+<text x="262" y="167" font-size="2.1" stroke="none" fill="#000">Node off or in reset: MINI-DIN does not work.</text>
+<text x="262" y="170.4" font-size="2.1" stroke="none" fill="#000">Back to the original: connect the cut, unsolder D3.</text>
+<text x="262" y="173.8" font-size="2.1" stroke="none" fill="#000">Do not connect D6 (GPIO16): the ROM transmits here at start-up.</text>
+</g>
+</svg>

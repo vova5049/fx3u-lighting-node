@@ -1,0 +1,42 @@
+[
+ {"kind": "pub", "user": "fx3u_pc", "topic": "fx3u/plc1/program/release", "expect": true},
+ {"kind": "pub", "user": "fx3u_pc", "topic": "fx3u/plc2/links/table", "expect": true},
+ {"kind": "pub", "user": "fx3u_pc", "topic": "fx3u/plc1/cmd/deploy", "expect": false},
+ {"kind": "pub", "user": "fx3u_pc", "topic": "fx3u/plc2/cmd/zone/01", "expect": false},
+ {"kind": "pub", "user": "fx3u_pc", "topic": "fx3u/plc1/state", "expect": false},
+ {"kind": "pub", "user": "fx3u_pc", "topic": "fx3u/plc1/firmware/release", "expect": false},
+ {"kind": "sub", "user": "fx3u_pc", "topic": "fx3u/plc1/update/state", "expect": true},
+ {"kind": "sub", "user": "fx3u_pc", "topic": "wled/abc123/api", "expect": false, "control_topic": "fx3u/plc1/status"},
+
+ {"kind": "pub", "user": "fx3u_plc1", "topic": "fx3u/plc2/state", "expect": true},
+ {"kind": "pub", "user": "fx3u_plc1", "topic": "homeassistant/light/fx3u_plc2/z01/config", "expect": true},
+ {"kind": "pub", "user": "fx3u_plc1", "topic": "fx3u/plc1/state", "expect": false},
+ {"kind": "pub", "user": "fx3u_plc1", "topic": "fx3u/plc1/cmd/deploy", "expect": false},
+ {"kind": "pub", "user": "fx3u_plc1", "topic": "homeassistant/light/fx3u_plc1/z01/config", "expect": false},
+ {"kind": "sub", "user": "fx3u_plc1", "topic": "fx3u/plc2/cmd/zone/01", "expect": true},
+ {"kind": "sub", "user": "fx3u_plc1", "topic": "fx3u/plc2/links/table", "expect": true},
+ {"kind": "sub", "user": "fx3u_plc1", "topic": "fx3u/plc1/cmd/zone/01", "expect": false, "control_topic": "fx3u/plc2/cmd/zone/02"},
+
+ {"kind": "pub", "user": "fx3u_node_plc1", "topic": "fx3u/plc1/state", "expect": true},
+ {"kind": "pub", "user": "fx3u_node_plc1", "topic": "homeassistant/light/fx3u_plc1/z01/config", "expect": true},
+ {"kind": "pub", "user": "fx3u_node_plc1", "topic": "fx3u/plc2/state", "expect": false},
+ {"kind": "pub", "user": "fx3u_node_plc1", "topic": "fx3u/plc2/cmd/deploy", "expect": false},
+ {"kind": "sub", "user": "fx3u_node_plc1", "topic": "fx3u/plc1/cmd/deploy", "expect": true},
+ {"kind": "sub", "user": "fx3u_node_plc1", "topic": "fx3u/plc2/cmd/zone/01", "expect": false, "control_topic": "fx3u/plc1/cmd/zone/02"},
+
+ {"kind": "pub", "user": "fx3u-ota", "topic": "fx3u/plc1/firmware/release", "expect": true},
+ {"kind": "pub", "user": "fx3u-ota", "topic": "fx3u/plc2/cmd/fw", "expect": true},
+ {"kind": "pub", "user": "fx3u-ota", "topic": "fx3u/plc1/cmd/deploy", "expect": false},
+ {"kind": "pub", "user": "fx3u-ota", "topic": "fx3u/plc1/program/release", "expect": false},
+ {"kind": "sub", "user": "fx3u-ota", "topic": "fx3u/plc2/fw/state", "expect": true},
+ {"kind": "sub", "user": "fx3u-ota", "topic": "fx3u/plc1/log", "expect": true},
+ {"kind": "sub", "user": "fx3u-ota", "topic": "fx3u/plc2/status", "expect": true},
+ {"kind": "sub", "user": "fx3u-ota", "topic": "fx3u/plc1/cmd/deploy", "expect": false, "control_topic": "fx3u/plc1/log"},
+
+ {"kind": "pub", "user": "homeassistant", "topic": "fx3u/plc1/cmd/deploy", "expect": true, "observer": "fx3u_node_plc1"},
+ {"kind": "pub", "user": "homeassistant", "topic": "wled/abc123/api", "expect": true, "observer": "wled_example"},
+ {"kind": "pub", "user": "wled_example", "topic": "wled/abc123/v", "expect": true},
+ {"kind": "pub", "user": "wled_example", "topic": "fx3u/plc1/cmd/zone/01", "expect": false},
+ {"kind": "pub", "user": "fx3u_bench1", "topic": "fx3u/bench1/state", "expect": true},
+ {"kind": "pub", "user": "fx3u_bench1", "topic": "fx3u/plc1/state", "expect": false}
+]

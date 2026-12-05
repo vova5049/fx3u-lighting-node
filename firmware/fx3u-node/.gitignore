@@ -1,0 +1,13 @@
+build/
+build-host/
+build-writecheck/
+build-writecheck.defaults
+build.log
+build-writecheck.log
+sdkconfig
+sdkconfig.old
+provision/secrets*.env
+!provision/secrets.env.example
+provision/out/
+build-tx*
+build-proto*

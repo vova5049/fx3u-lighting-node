@@ -1,0 +1,68 @@
+menu "fx3u-node"
+
+config FX3U_TX_WIRED
+    bool "TX to the PLC is wired (GPIO21 -> 74LVC1G07, iteration 2 hardware)"
+    default n
+    help
+        Without this option GPIO21 is never an output and the node only listens (xiao-bridge D5).
+        Enable only after the separate GO for the TX path.
+
+config FX3U_WRITE_ENABLE
+    bool "Allow program writes, STOP and RUN (deploy/recover)"
+    depends on FX3U_TX_WIRED
+    default n
+    help
+        Compiles the write frames E1/E7/E8 into the core (D16). Requires the GO conditions of D20.
+
+config FX3U_BAUD_SWITCH
+    bool "115200 negotiation with the GX sequence (D23, to be qualified)"
+    depends on FX3U_TX_WIRED
+    default y
+    help
+        Compiles the two exact GX frames (E1 to 0x0EEC, A5). Used only when the run-time
+        setting asks for 115200 (fxcfg "baud" or the HA select). Default speed stays 9600.
+
+config FX3U_CLOCK_SET
+    bool "PLC clock from NTP through a D mailbox (D26)"
+    depends on FX3U_TX_WIRED
+    default n
+    help
+        Compiles word writes limited to 8 D words (D0..D127) of the clock mailbox. The PLC
+        program must run TWR on the request word. Needs the mailbox address in fxcfg (clk_d).
+
+config FX3U_MAILBOX
+    bool "Virtual M space: ESP-NOW STATE + request/copy writes"
+    depends on FX3U_TX_WIRED
+    default n
+    help
+        Compiles D word writes limited to the request words D36..D39 and the copy blocks D48+8*r of
+        other stations, only while the status window shows the program signature (D35 = 22099).
+        Adds HA light entities per zone (cmd/zone/NN ON|OFF). Needs the v3.1 PLC program.
+
+config FX3U_PROTO
+    bool "Prototype: ESP-NOW links with a PLC model instead of the UART (no PLC)"
+    depends on !FX3U_MAILBOX
+    default n
+    help
+        For two spare boards: no UART to a PLC; the link task uses a model of the PLC port with
+        9600 timing. Clicks come from MQTT fx3u/<st>/emu/click.
+
+config FX3U_POLL_MS
+    int "PLC polling period [ms]"
+    default 1000
+
+config FX3U_MQTT_TLS_URI
+    string "MQTT over TLS: broker URI used instead of the legacy plaintext URI"
+    default "mqtts://192.0.2.226:8883"
+    help
+        TLS-only image. The broker certificate is checked
+        against keys/mqtt_ca.crt and the host (IP SAN). There is no fallback to plaintext.
+
+config FX3U_MQTT_LEGACY_URI
+    string "Legacy plaintext URI that is migrated to FX3U_MQTT_TLS_URI"
+    default "mqtt://192.0.2.226:1883"
+    help
+        Only this exact config value is migrated (no USB provisioning needed). Any other mqtt:// URI is refused:
+        the node does not log in.
+
+endmenu

@@ -1,0 +1,11 @@
+{
+  "filename": "fx3u_toolkit-0.1.0.dev3-py3-none-any.whl",
+  "sha256": "93c95ff9048a8a9bb29c8fbef62d2757e0ccd5229db325f1788636a629c88a3b",
+  "version": "0.1.0.dev3",
+  "runtime": "pure Python, no GX/Mitsubishi DLLs",
+  "source_commit": "95e3da0ed36670c21eeef8da4c9e3fb2edd5f9ff",
+  "source_dirty": false,
+  "hardware_evidence": "Selected 2026-11-14 bench cases retained; later recovery/checksum branches host-tested, not rerun on PLC; TWR CPU sample 2026-12-02 (twr_20261202)",
+  "source_repository": "https://github.com/vova5049/plc-workbench",
+  "source_published": true
+}

@@ -1,0 +1,31 @@
+# fx3u-node defaults (ESP-IDF v5.5.5, XIAO ESP32-C6). D14/D16: TX and write OFF by default.
+CONFIG_IDF_TARGET="esp32c6"
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+# Console on USB-Serial-JTAG: UART0 and UART1 are both needed as PLC receivers (D14).
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y
+# D18: brown-out reset on, task watchdog on.
+CONFIG_ESP_BROWNOUT_DET=y
+CONFIG_ESP_TASK_WDT_EN=y
+CONFIG_ESP_TASK_WDT_TIMEOUT_S=10
+# esp-mqtt delivers large releases in parts; the app assembles them with a limit.
+CONFIG_MQTT_BUFFER_SIZE=4096
+CONFIG_FX3U_TX_WIRED=n
+CONFIG_FX3U_WRITE_ENABLE=n
+# D21: OTA with bootloader rollback (new image valid only after MQTT connects).
+CONFIG_BOOTLOADER_APP_ROLLBACK_ENABLE=y
+# D27: the UART ISR keeps working while flash writes (NVS, OTA) disable the cache: the relay
+# FIFO (128 B = 11 ms at 115200) would overflow otherwise.
+CONFIG_UART_ISR_IN_IRAM=y
+# D26: SNTP
+CONFIG_LWIP_SNTP_MAX_SERVERS=2
+# MQTT over TLS: buffers only while a record is in flight, date checks on.
+CONFIG_MBEDTLS_DYNAMIC_BUFFER=y
+CONFIG_MBEDTLS_DYNAMIC_FREE_CONFIG_DATA=y
+CONFIG_MBEDTLS_DYNAMIC_FREE_CA_CERT=y
+CONFIG_MBEDTLS_HAVE_TIME_DATE=y
+# Bridge 5020: TLS 1.2 PSK
+CONFIG_MBEDTLS_PSK_MODES=y
+CONFIG_MBEDTLS_KEY_EXCHANGE_PSK=y

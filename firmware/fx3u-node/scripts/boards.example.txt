@@ -1,0 +1,5 @@
+# Board registry example. Copy to scripts/boards.txt and put your own boards there.
+# flash.sh and provision.sh write only to a board whose BASE MAC (esptool read-mac) is in boards.txt.
+# station  base_mac           role   note
+plc1       00:00:00:00:00:00  node   example: XIAO ESP32-C6 at the programming port of PLC1
+bench1     00:00:00:00:00:01  proto  example: test board without PLC
